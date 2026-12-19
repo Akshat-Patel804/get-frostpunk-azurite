@@ -189,6 +189,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Frostpunk · Updated 2026-12-18 · Shared under the MIT License*
+*Frostpunk · Updated 2026-12-19 · Shared under the MIT License*
 
-<!-- updated 2026-12-18 -->
+<!-- updated 2026-12-19 -->
